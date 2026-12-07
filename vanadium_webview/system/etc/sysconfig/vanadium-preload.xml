@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+    <allowed-system-preload package="local.overlay.webview"/>
+    <allowed-system-preload package="app.vanadium.browser"/>
+    <allowed-system-preload package="app.vanadium.webview"/>
+</config>

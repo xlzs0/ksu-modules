@@ -1,0 +1,6 @@
+id=vanadium_webview
+name=vanadium_webview
+version=1
+versionCode=1
+author=xlzs0
+description=adds vanadium to the webview allowlist
