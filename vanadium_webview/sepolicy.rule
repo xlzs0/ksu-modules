@@ -1,0 +1,1 @@
+deny webview_zygote webview_zygote process execmem
